@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Why Seek Advice? — Watchtower Study Guide</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root{
+    --bg:#fafafa;
+    --card:#ffffff;
+    --ink:#1f2937;
+    --muted:#4b5563;
+    --accent:#2563eb;
+    --rule:#e5e7eb;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+    color:var(--ink); background:var(--bg); display:flex; min-height:100vh;
+  }
+  nav{
+    width: 320px; max-width: 40vw; border-right:1px solid var(--rule);
+    background:#f7f8fc; padding:18px; position:sticky; top:0; height:100vh; overflow:auto;
+  }
+  nav h1{font-size:18px;margin:0 0 10px 0}
+  nav input{width:100%; padding:10px 12px; border:1px solid var(--rule); border-radius:10px; margin-bottom:10px}
+  nav ul{list-style:none; padding:0; margin:0}
+  nav li{margin:6px 0}
+  nav a{display:block; padding:8px 10px; text-decoration:none; border-radius:10px; color:var(--ink)}
+  nav a:hover{background:#eef2ff; color:#1e40af}
+  main{flex:1; padding:24px; overflow:auto}
+  section{background:var(--card); border:1px solid var(--rule); border-radius:14px; padding:20px; margin:0 0 18px 0; box-shadow:0 1px 0 rgba(0,0,0,.02)}
+  h2{margin:0 0 8px 0; font-size:22px}
+  .q{color:var(--muted); font-weight:600; margin-top:6px}
+  .answer{margin:8px 0 8px 0}
+  .scripture{background:#eef6ff; border-left:4px solid #93c5fd; padding:10px 12px; border-radius:10px; margin:10px 0}
+  .scripture p{margin:6px 0}
+  .application{font-weight:bold; text-decoration: underline; font-style: italic;}
+  .meta{display:grid; grid-template-columns: 1fr 1fr; gap:8px; margin-top:10px}
+  .badge{display:inline-block; font-size:14px; background:#f1f5f9; border:1px solid var(--rule); padding:6px 8px; border-radius:999px}
+  .foot{color:var(--muted); font-size:13px; margin-top:6px}
+  .review-title{font-size:26px;margin:0 0 12px 0}
+  .review-item{border-top:1px dashed var(--rule); padding-top:12px; margin-top:12px}
+  .sr{position:absolute;left:-9999px}
+</style>
+<script>
+  function filterNav(){
+    const q = document.getElementById('navSearch').value.toLowerCase();
+    document.querySelectorAll('nav li').forEach(li=>{
+      const t = li.textContent.toLowerCase();
+      li.style.display = t.includes(q) ? '' : 'none';
+    });
+  }
+  function jump(id){
+    const el = document.getElementById(id);
+    if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+  }
+</script>
+</head>
+<body>
+  <nav>
+    <h1>Why Seek Advice? — Study Guide</h1>
+    <input id="navSearch" placeholder="Filter navigation…" oninput="filterNav()">
+    <ul>
+      <li><a href="#p1">Paragraph 1 — How can we make wise decisions and have our plans succeed?</a></li>
+      <li><a href="#p2">Paragraph 2 — What does Jehovah promise to do for us?</a></li>
+      <li><a href="#p3">Paragraph 3 — What will we consider in this article?</a></li>
+      <li><a href="#p4">Paragraph 4 — If we are to benefit from good advice, what qualities must we have?</a></li>
+      <li><a href="#p5">Paragraph 5 — What achievements could have made King David become proud?</a></li>
+      <li><a href="#p6">Paragraph 6 — How do we know that David welcomed advice?</a></li>
+      <li><a href="#p7">Paragraph 7 — What lessons can we learn from David’s example?</a></li>
+      <li><a href="#p8">Paragraph 8 — Why was Jonathan qualified to give advice to David?</a></li>
+      <li><a href="#p9">Paragraph 9 — Who should be consulted when we need advice?</a></li>
+      <li><a href="#p10">Paragraph 10 — What will we now consider?</a></li>
+      <li><a href="#p11">Paragraph 11 — Sometimes, what might we do when seeking advice?</a></li>
+      <li><a href="#p12">Paragraph 12 — What did King Rehoboam do when he had to decide?</a></li>
+      <li><a href="#p13">Paragraph 13 — How can we know if we have an open mind and heart?</a></li>
+      <li><a href="#p14">Paragraph 14 — When we receive advice, what must we remember?</a></li>
+      <li><a href="#p15">Paragraph 15 — What must we be careful not to do, and why?</a></li>
+      <li><a href="#p16">Paragraph 16 — What situation developed in Corinth, and who should decide?</a></li>
+      <li><a href="#p17">Paragraph 17 — What could happen if we just copy what others do?</a></li>
+      <li><a href="#p18">Paragraph 18 — What has Jehovah done for us?</a></li>
+      <li><a href="#p19">Paragraph 19 — How can we continue to make Jehovah happy?</a></li>
+      <li><a href="#review">Review Questions</a></li>
+    </ul>
+  </nav>
+  <main>
+
+<section id="p1">
+  <h2>Paragraph 1 — How can we make wise decisions and have our plans succeed?</h2>
+  <div class="q">Question</div>
+  <div class="answer"><strong>Answer:</strong> By seeking counsel—especially from God’s Word—and inviting input from multiple advisers, we make wiser decisions and our plans are more likely to succeed.</div>
+  <div class="scripture"><p><strong>Proverbs 13:10:</strong> Presumptuousness leads only to strife, But wisdom belongs to those who seek advice. <span class="application">Application:</span> Cultivate humility that actively asks for input before acting.</p></div>
+  <div class="scripture"><p><strong>Proverbs 15:22:</strong> Plans fail when there is no consultation, But there is accomplishment through many advisers. <span class="application">Application:</span> Before big choices, assemble a small circle of mature advisers.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Humility + counsel ⇒ success.</div>
+    <div class="badge"><strong>Call to Action:</strong> Identify two mature publishers you will consult for your next significant decision.</div>
+  </div>
+</section>
+
+
+<section id="p2">
+  <h2>Paragraph 2 — What does Jehovah promise to do for us?</h2>
+  <div class="answer"><strong>Answer:</strong> Jehovah promises personal guidance—he gives advice with his eye upon us.</div>
+  <div class="scripture"><p><strong>Psalm 32:8:</strong> I will give you insight and instruct you in the way you should go. I will give you advice with my eye upon you. <span class="application">Application:</span> Pray specifically, then watch for Scriptural direction and loving counsel.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Jehovah’s counsel is personal and protective.</div>
+    <div class="badge"><strong>Call to Action:</strong> Begin each day this week with Psalm 32:8 and a prayer for guidance on one decision.</div>
+  </div>
+</section>
+
+
+<section id="p3">
+  <h2>Paragraph 3 — What will we consider in this article?</h2>
+  <div class="answer"><strong>Answer:</strong> Four areas: the needed qualities, who can advise us, how to keep an open mind and heart, and why we should not ask others to decide for us.</div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Prepared hearts receive counsel.</div>
+    <div class="badge"><strong>Call to Action:</strong> Choose the one area you find hardest and journal one step to improve this week.</div>
+  </div>
+</section>
+
+
+<section id="p4">
+  <h2>Paragraph 4 — If we are to benefit from good advice, what qualities must we have?</h2>
+  <div class="answer"><strong>Answer:</strong> Humility and modesty—recognizing our limits—make us receptive to counsel.</div>
+  <div class="scripture"><p><strong>Micah 6:8:</strong> He has told you, O man, what is good. And what is Jehovah requiring of you? Only to exercise justice, to love kindness, and to walk modestly with your God! <span class="application">Application:</span> Approach advice sessions with modesty, eager to learn.</p></div>
+  <div class="scripture"><p><strong>1 Peter 5:5:</strong> In the same way, you younger men, be in subjection to the older men. But all of you clothe yourselves with humility toward one another, because God opposes the haughty but gives undeserved kindness to the humble. <span class="application">Application:</span> ‘Put on’ humility before seeking feedback.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Modesty opens the door to wisdom.</div>
+    <div class="badge"><strong>Call to Action:</strong> Before asking advice, write one sentence admitting what you don’t know yet.</div>
+  </div>
+</section>
+
+
+<section id="p5">
+  <h2>Paragraph 5 — What achievements could have made King David become proud?</h2>
+  <div class="answer"><strong>Answer:</strong> His musical skill, Jehovah’s spirit upon him, and military victories—including Goliath—could have fueled pride.</div>
+  <div class="scripture"><p><strong>1 Samuel 16:18-19:</strong> Then one of the attendants answered and said: “Look! I have seen a son of Jesse the Bethlehemite who knows how to play the harp, and he is a mighty, valiant man, a warrior, and he speaks well, and he is handsome; and Jehovah is with him.” So Saul sent messengers to Jesse and said: “Send me your son David, who is with the flock.” <span class="application">Application:</span> Natural gifts and success can tempt us to stop listening; keep seeking counsel.</p></div>
+  <div class="scripture"><p><strong>1 Samuel 17:37, 50:</strong> David added: “Jehovah, who rescued me from the paw of the lion and the paw of the bear, he is the one who will rescue me from the hand of this Philistine.” ... So David prevailed over the Philistine with a sling and a stone; without a sword in his hand, he struck down the Philistine and put him to death. <span class="application">Application:</span> Credit Jehovah for outcomes to stay teachable.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Success must deepen, not dull, our humility.</div>
+    <div class="badge"><strong>Call to Action:</strong> After a win this week, thank Jehovah and ask one friend, “What could I improve next time?”</div>
+  </div>
+</section>
+
+
+<section id="p6">
+  <h2>Paragraph 6 — How do we know that David welcomed advice?</h2>
+  <div class="answer"><strong>Answer:</strong> As king he surrounded himself with advisers and earlier accepted Abigail’s counsel, averting bloodshed.</div>
+  <div class="scripture"><p><strong>1 Chronicles 27:32-34:</strong> Jonathan, David’s uncle, was an adviser; he was a man of understanding and a scribe. Jehiel the son of Hachmoni was with the king’s sons. Ahithophel was an adviser to the king, and Hushai the Archite was the king’s friend. Jehoiada the son of Benaiah and Abiathar succeeded Ahithophel. Joab was chief of the army. <span class="application">Application:</span> Keep wise, spiritually minded people close.</p></div>
+  <div class="scripture"><p><strong>1 Samuel 25:32-34:</strong> David then said to Abigail: “Praise Jehovah the God of Israel, who sent you this day to meet me! And blessed be your good sense! Blessed be you, who have restrained me this day from incurring bloodguilt and from taking revenge with my own hand. Otherwise, as surely as Jehovah the God of Israel who has restrained me from harming you lives, if you had not come quickly to meet me, not one male of Nabal’s would have been left alive by the morning light.” <span class="application">Application:</span> Thank those who give needed counsel—even if it stings.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Welcoming reproof prevents disaster.</div>
+    <div class="badge"><strong>Call to Action:</strong> Send a thank‑you note to someone whose advice helped you recently.</div>
+  </div>
+</section>
+
+
+<section id="p7">
+  <h2>Paragraph 7 — What lessons can we learn from David’s example?</h2>
+  <div class="answer"><strong>Answer:</strong> Even talented or authoritative ones still need advice and should listen regardless of the source.</div>
+  <div class="scripture"><p><strong>Ecclesiastes 4:13:</strong> Better is a poor but wise child than an old but foolish king, who no longer knows how to take a warning. <span class="application">Application:</span> Never age out of being correctable.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Teachability outranks status.</div>
+    <div class="badge"><strong>Call to Action:</strong> Invite feedback from someone younger on one of your routines.</div>
+  </div>
+</section>
+
+
+<section id="p8">
+  <h2>Paragraph 8 — Why was Jonathan qualified to give advice to David?</h2>
+  <div class="answer"><strong>Answer:</strong> He had a strong relationship with Jehovah and firsthand experience dealing with Saul.</div>
+  <div class="scripture"><p><strong>1 Samuel 20:9-13:</strong> Jonathan said: “It is unthinkable for you to die! If I learn that my father is determined to harm you, would I not tell you?” Then Jonathan said to David: “Tomorrow is the new moon, and you will be missed, for your seat will be vacant. On the third day, you should go down quickly to the place where you hid on the day of the deed, and stay near the stone Ezel. I will shoot three arrows to one side of it, as if I were shooting at a target. I will then send the attendant, saying, ‘Go, find the arrows.’ If I say to the attendant, ‘Look! The arrows are on this side of you; get them,’ then come, for as Jehovah is living, it means you have peace and there is no danger. But if I say, ‘Look! The arrows are beyond you,’ then go, for Jehovah has sent you away. <span class="application">Application:</span> Seek advisers who know Jehovah and understand your specific challenge.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Competence + spirituality = reliable counsel.</div>
+    <div class="badge"><strong>Call to Action:</strong> List two people whose experience directly matches a challenge you face; plan a brief call with one.</div>
+  </div>
+</section>
+
+
+<section id="p9">
+  <h2>Paragraph 9 — Who should be consulted when we need advice?</h2>
+  <div class="answer"><strong>Answer:</strong> Those with a good relationship with Jehovah and experience in the matter—ideally people who know us well.</div>
+  <div class="scripture"><p><strong>Proverbs 13:20:</strong> The one walking with the wise will become wise, But the one who has dealings with the stupid will fare badly. <span class="application">Application:</span> Choose spiritually wise companions for counsel.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Proximity to wisdom shapes outcomes.</div>
+    <div class="badge"><strong>Call to Action:</strong> Pair with a seasoned couple for ongoing mentorship about life decisions.</div>
+  </div>
+</section>
+
+
+<section id="p10">
+  <h2>Paragraph 10 — What will we now consider?</h2>
+  <div class="answer"><strong>Answer:</strong> Why we must keep an open mind and heart and why we should avoid asking others to decide for us.</div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Openness precedes accurate decisions.</div>
+    <div class="badge"><strong>Call to Action:</strong> Pray to welcome advice that challenges your preference.</div>
+  </div>
+</section>
+
+
+<section id="p11">
+  <h2>Paragraph 11 — Sometimes, what might we do when seeking advice?</h2>
+  <div class="answer"><strong>Answer:</strong> Seek confirmation for decisions already made instead of genuine counsel—closing our mind and heart.</div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Confirmation bias blocks wisdom.</div>
+    <div class="badge"><strong>Call to Action:</strong> Ask one adviser to tell you what you may not want to hear.</div>
+  </div>
+</section>
+
+
+<section id="p12">
+  <h2>Paragraph 12 — What did King Rehoboam do when he had to decide?</h2>
+  <div class="answer"><strong>Answer:</strong> He asked older men but rejected their counsel and embraced peers who told him what he wanted—disastrously.</div>
+  <div class="scripture"><p><strong>1 Kings 12:2-7:</strong> As soon as Jeroboam the son of Nebat heard of it (he was still in Egypt because he had fled from King Solomon), Jeroboam returned from Egypt. Then they sent for him, and Jeroboam and all the congregation of Israel came to Rehoboam and said: “Your father made our yoke harsh. Now lighten the harsh labor of your father and the heavy yoke he put on us, and we will serve you.” He said to them: “Go away for three days, then return to me.” So the people went away. King Rehoboam then consulted with the older men who had served his father Solomon while he was alive, saying: “What advice would you give on how to reply to this people?” They answered him: “If today you would become a servant to this people and submit to their request and give them a favorable answer, they will always be your servants.” <span class="application">Application:</span> Give weight to seasoned, godly counsel—especially when it calls for humility.</p></div>
+  <div class="scripture"><p><strong>1 Kings 12:8-14:</strong> But he rejected the counsel that the older men gave him, and he consulted with the young men who had grown up with him and who were now his attendants. He asked them: “What advice do you give on how we should reply to this people who have said to me, ‘Make the yoke your father put on us lighter’?” The young men who had grown up with him said to him: “This is what you should say to this people who have said to you, ‘Your father made our yoke heavy, but you should make it lighter for us’; this is what you should tell them, ‘My little finger will be thicker than my father’s hips. My father imposed on you a heavy yoke, but I will add to your yoke. My father punished you with whips, but I will punish you with scourges.’” ... The king answered the people harshly, rejecting the counsel that the older men had given him. <span class="application">Application:</span> Beware advisers who merely amplify your pride.</p></div>
+  <div class="scripture"><p><strong>1 Kings 12:16-19:</strong> When all Israel saw that the king had refused to listen to them, the people replied to the king: “What share do we have in David? We have no inheritance in the son of Jesse. To your tents, O Israel! Now look after your own house, O David.” With that Israel returned to their homes. ... So Israel has been in revolt against the house of David down to this day. <span class="application">Application:</span> Ignoring wise counsel divides families and congregations; choose peace‑making replies.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Pride deafens; humility listens.</div>
+    <div class="badge"><strong>Call to Action:</strong> When advisers disagree, pause and re‑read the older, Scripture‑anchored counsel first.</div>
+  </div>
+</section>
+
+
+<section id="p13">
+  <h2>Paragraph 13 — How can we know if we have an open mind and heart?</h2>
+  <div class="answer"><strong>Answer:</strong> Test yourself: Do you quickly dismiss counsel that contradicts your preference?</div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Openness shows in how we handle unwanted advice.</div>
+    <div class="badge"><strong>Call to Action:</strong> Keep a log of advice you initially resisted and note outcomes after reflection.</div>
+  </div>
+</section>
+
+
+<section id="p14">
+  <h2>Paragraph 14 — When we receive advice, what must we remember?</h2>
+  <div class="answer"><strong>Answer:</strong> Our heart is treacherous; the counsel we need most is often what we least want to hear.</div>
+  <div class="scripture"><p><strong>Ephesians 6:4:</strong> And fathers, do not be irritating your children, but go on bringing them up in the discipline and admonition of Jehovah. <span class="application">Application:</span> Weigh how choices affect your family’s spirituality.</p></div>
+  <div class="scripture"><p><strong>1 Timothy 5:8:</strong> Certainly if anyone does not provide for those who are his own, and especially for those who are members of his household, he has disowned the faith and is worse than a person without faith. <span class="application">Application:</span> Spiritual and material care are core responsibilities; factor them in.</p></div>
+  <div class="scripture"><p><strong>Jeremiah 17:9:</strong> The heart is more treacherous than anything else and is desperate. Who can know it? <span class="application">Application:</span> Mistrust impulse; validate decisions with Scripture and counsel.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Feelings can mislead; principles guide.</div>
+    <div class="badge"><strong>Call to Action:</strong> Ask one elder to play ‘devil’s advocate’ to stress‑test your plan.</div>
+  </div>
+</section>
+
+
+<section id="p15">
+  <h2>Paragraph 15 — What must we be careful not to do, and why?</h2>
+  <div class="answer"><strong>Answer:</strong> Do not hand off your responsibility by asking others to decide for you; each must carry his load.</div>
+  <div class="scripture"><p><strong>Galatians 6:4-5:</strong> But let each one examine his own actions, and then he will have cause for rejoicing in regard to himself alone, and not in comparison with the other person. For each one will carry his own load. <span class="application">Application:</span> Own your decisions before Jehovah; seek advice but decide personally.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Personal accountability is non‑delegable.</div>
+    <div class="badge"><strong>Call to Action:</strong> Write a one‑page conscience statement on a current decision, including scriptures guiding you.</div>
+  </div>
+</section>
+
+
+<section id="p16">
+  <h2>Paragraph 16 — What situation developed in Corinth, and who should decide?</h2>
+  <div class="answer"><strong>Answer:</strong> Regarding meat possibly offered to idols, Christians had to decide by conscience; Paul did not make their decisions for them.</div>
+  <div class="scripture"><p><strong>1 Corinthians 8:7:</strong> However, not all have this knowledge. But some, because of their former association with the idol, eat it as something sacrificed to an idol, and their conscience, being weak, is defiled. <span class="application">Application:</span> Respect that consciences differ; do not judge.</p></div>
+  <div class="scripture"><p><strong>1 Corinthians 10:25-26:</strong> Eat whatever is sold in a meat market, making no inquiry because of your conscience; for “to Jehovah belong the earth and everything in it.” <span class="application">Application:</span> Where scripture allows latitude, decide conscientiously without over‑inquiring.</p></div>
+  <div class="scripture"><p><strong>Romans 14:10-12:</strong> But why do you judge your brother? Or why do you also look down on your brother? For we will all stand before the judgment seat of God; for it is written: “As surely as I live,” says Jehovah, “to me every knee will bend, and every tongue will make open acknowledgment to God.” So, then, each of us will render an account for himself to God. <span class="application">Application:</span> Make decisions you can explain to Jehovah with a clean conscience.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Matters of conscience require personal decision‑making.</div>
+    <div class="badge"><strong>Call to Action:</strong> List your conscience positions on two medical or ethical questions and the scriptures shaping them.</div>
+  </div>
+</section>
+
+
+<section id="p17">
+  <h2>Paragraph 17 — What could happen if we just copy what others do?</h2>
+  <div class="answer"><strong>Answer:</strong> Imitating others can weaken our own conscience; growth comes from exercising it and doing our research first.</div>
+  <div class="scripture"><p><strong>Romans 14:4:</strong> Who are you to judge the servant of another? It is before his own master that he stands or falls. Indeed, he will be made to stand, for Jehovah can make him stand. <span class="application">Application:</span> Avoid pressuring others—or yourself—to copy someone’s choice.</p></div>
+  <div class="scripture"><p><strong>Hebrews 5:14:</strong> But solid food belongs to mature people, to those who through use have their powers of discernment trained to distinguish both right and wrong. <span class="application">Application:</span> Train conscience by regular, thoughtful use aligned with scripture.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Discernment grows with practice, not mimicry.</div>
+    <div class="badge"><strong>Call to Action:</strong> Research one sensitive topic (e.g., blood fractions) using jw.org, then note your conclusion + reasons.</div>
+  </div>
+</section>
+
+
+<section id="p18">
+  <h2>Paragraph 18 — What has Jehovah done for us?</h2>
+  <div class="answer"><strong>Answer:</strong> He entrusted us with decisions, provided the Bible, and gave wise friends to help us reason on principles.</div>
+  <div class="scripture"><p><strong>Proverbs 3:21-23:</strong> My son, do not lose sight of them. Safeguard practical wisdom and thinking ability; and they will give you life and adorn you with charm. Then you will walk on your way in safety, and your foot will not stumble. <span class="application">Application:</span> Keep Bible principles in view to walk safely through choices.</p></div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Jehovah equips before he expects.</div>
+    <div class="badge"><strong>Call to Action:</strong> Memorize one principle text that applies to your current decision.</div>
+  </div>
+</section>
+
+
+<section id="p19">
+  <h2>Paragraph 19 — How can we continue to make Jehovah happy?</h2>
+  <div class="answer"><strong>Answer:</strong> By maturing spiritually—seeking advice and making decisions that honor him.</div>
+  <div class="meta">
+    <div class="badge"><strong>Lessons Learned:</strong> Maturity = advice‑seeking + principled decisions.</div>
+    <div class="badge"><strong>Call to Action:</strong> Schedule a quarterly check‑in with a mature friend to review major decisions and scriptures guiding them.</div>
+  </div>
+</section>
+
+<section id="review">
+  <h2 class="review-title">Review Questions</h2>
+
+  <div class="review-item">
+    <div class="q"><strong>Question:</strong> To benefit from good advice, why must I be humble and modest?</div>
+    <div class="answer"><strong>Answer (Paragraphs 4–7):</strong> Humility/modesty make us teachable like David, so counsel can penetrate and protect us from serious mistakes.</div>
+    <div class="scripture">
+      <p><strong>Micah 6:8:</strong> He has told you, O man, what is good. And what is Jehovah requiring of you? Only to exercise justice, to love kindness, and to walk modestly with your God! <span class="application">Application:</span> Approach every advice session with modest expectations and readiness to change.</p>
+      <p><strong>Ecclesiastes 4:13:</strong> Better is a poor but wise child than an old but foolish king, who no longer knows how to take a warning. <span class="application">Application:</span> Value correction more than status or past successes.</p>
+    </div>
+    <div class="foot"><strong>Lesson Learned:</strong> Modesty is the doorway to wisdom. <strong>Call to Action:</strong> Ask one person this week: “What blind spot should I watch for?”</div>
+  </div>
+
+  <div class="review-item">
+    <div class="q"><strong>Question:</strong> To benefit from good advice, why must I keep an open mind and heart?</div>
+    <div class="answer"><strong>Answer (Paragraphs 11–14):</strong> An open heart avoids confirmation bias—as Rehoboam’s example warns—and accepts needed counsel even when inconvenient.</div>
+    <div class="scripture">
+      <p><strong>1 Kings 12:6-8 (sel.):</strong> Rehoboam consulted older men but rejected their counsel and listened to the young men who grew up with him. <span class="application">Application:</span> Give extra weight to seasoned, principle‑based counsel, especially when it challenges pride.</p>
+      <p><strong>Jeremiah 17:9:</strong> The heart is more treacherous than anything else and is desperate. Who can know it? <span class="application">Application:</span> Verify feelings against Scripture before deciding.</p>
+    </div>
+    <div class="foot"><strong>Lesson Learned:</strong> Openness protects from ruin. <strong>Call to Action:</strong> Delay a big decision 48 hours to pray, review counsel, and reassess motives.</div>
+  </div>
+
+  <div class="review-item">
+    <div class="q"><strong>Question:</strong> To benefit from good advice, why must I make my own decisions?</div>
+    <div class="answer"><strong>Answer (Paragraphs 15–17):</strong> Because each one must render an account to God; copying others weakens conscience, whereas thoughtful use trains discernment.</div>
+    <div class="scripture">
+      <p><strong>Galatians 6:4-5:</strong> But let each one examine his own actions... For each one will carry his own load. <span class="application">Application:</span> Write your decision and reasons before asking for feedback.</p>
+      <p><strong>Romans 14:10-12:</strong> ...each of us will render an account for himself to God. <span class="application">Application:</span> Choose in a way you can explain to Jehovah with peace of mind.</p>
+      <p><strong>Hebrews 5:14:</strong> But solid food belongs to mature people... powers of discernment trained to distinguish both right and wrong. <span class="application">Application:</span> Practice conscience use—do your research first, then seek input.</p>
+    </div>
+    <div class="foot"><strong>Lesson Learned:</strong> Responsibility strengthens conscience. <strong>Call to Action:</strong> Draft a one‑page “decision memo” for a current matter with scriptures and pros/cons.</div>
+  </div>
+</section>
+
+  </main>
+</body>
+</html>
